@@ -1,5 +1,6 @@
 * Use GNU Stow
 * Allow for common settings and "profiles" (e.g. work vs. home)
+* *nix platform independent
 
 Stuff to put here:
 * Useful scripts
